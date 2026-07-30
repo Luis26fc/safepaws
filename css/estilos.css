@@ -1,0 +1,323 @@
+/* Estilo para el fondo de la página y tipo de letra [3] */
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    background-color: #e0f7fa; /* Un tono azul claro muy amigable */
+    color: #333333;
+    margin: 0;
+    padding: 20px;
+}
+
+/* Estilo para el título principal */
+h1 {
+    color: #00838f;
+    text-shadow: 1px 1px 2px rgba(0,0,0,0.1);
+}
+
+/* =========================================
+   Estilos de la Tabla y el Formulario
+   ========================================= */
+
+/* Convertimos la tabla en una "tarjeta" moderna */
+table {
+    background-color: #ffffff;
+    border-radius: 10px; /* Bordes redondeados */
+    box-shadow: 0px 4px 8px rgba(0,0,0,0.15); /* Sombra elegante */
+    border: none; /* Quitamos el borde feo por defecto */
+    width: 50%;
+    min-width: 400px;
+    margin: 0 auto; /* Centrar la tabla */
+    overflow: hidden;
+}
+
+/* Estilo para las celdas de la tabla */
+td {
+    border: none;
+    border-bottom: 1px solid #f0f0f0; /* Línea separadora suave */
+    padding: 15px;
+    font-size: 16px;
+}
+
+/* Estilo para la cabecera de la tabla (donde dice "Datos de la Mascota") */
+td[bgcolor="#f2f2f2"] {
+    background-color: #00acc1 !important; 
+    color: white;
+    font-size: 18px;
+    border-radius: 10px 10px 0 0;
+}
+
+/* =========================================
+   Estilos de los Campos de Entrada (Inputs)
+   ========================================= */
+input[type="text"],
+input[type="number"],
+select {
+    width: 90%;
+    padding: 8px;
+    border: 1px solid #cccccc;
+    border-radius: 5px;
+    font-size: 14px;
+}
+
+input[type="text"]:focus,
+input[type="number"]:focus,
+select:focus {
+    border-color: #00acc1;
+    outline: none;
+    box-shadow: 0 0 5px rgba(0, 172, 193, 0.5);
+}
+
+/* =========================================
+   Estilos de los Botones
+   ========================================= */
+input[type="submit"],
+input[type="reset"] {
+    padding: 10px 20px;
+    margin: 10px 5px;
+    border: none;
+    border-radius: 5px;
+    font-size: 16px;
+    font-weight: bold;
+    cursor: pointer;
+    transition: background-color 0.3s ease;
+}
+
+/* Botón de Registrar */
+input[type="submit"] {
+    background-color: #ff9800; /* Naranja llamativo */
+    color: white;
+}
+
+input[type="submit"]:hover {
+    background-color: #fb8c00;
+}
+
+/* Botón de Limpiar */
+input[type="reset"] {
+    background-color: #9e9e9e; /* Gris neutro */
+    color: white;
+}
+
+input[type="reset"]:hover {
+    background-color: #757575;
+}
+
+/* =========================================
+   Barra de navegación (menú principal)
+   ========================================= */
+.navbar {
+    background-color: #00838f;
+    padding: 15px 30px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    border-radius: 10px;
+    box-shadow: 0px 4px 8px rgba(0,0,0,0.15);
+    margin-bottom: 25px;
+    flex-wrap: wrap;
+}
+
+.navbar .marca {
+    color: white;
+    font-size: 22px;
+    font-weight: bold;
+}
+
+.navbar a {
+    color: white;
+    text-decoration: none;
+    margin: 0 8px;
+    padding: 8px 14px;
+    border-radius: 5px;
+    font-size: 14px;
+    transition: background-color 0.2s ease;
+}
+
+.navbar a:hover {
+    background-color: rgba(255,255,255,0.2);
+}
+
+.navbar .salir {
+    background-color: #e53935;
+}
+
+.navbar .salir:hover {
+    background-color: #c62828;
+}
+
+/* =========================================
+   Tarjetas del menú principal
+   ========================================= */
+.contenedor-tarjetas {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 20px;
+    max-width: 900px;
+    margin: 0 auto;
+}
+
+.tarjeta-modulo {
+    background-color: #ffffff;
+    border-radius: 10px;
+    box-shadow: 0px 4px 8px rgba(0,0,0,0.15);
+    padding: 25px;
+    width: 220px;
+    text-align: center;
+    text-decoration: none;
+    color: #333333;
+    transition: transform 0.2s ease, box-shadow 0.2s ease;
+    border-top: 5px solid #00acc1;
+}
+
+.tarjeta-modulo:hover {
+    transform: translateY(-5px);
+    box-shadow: 0px 8px 16px rgba(0,0,0,0.2);
+}
+
+.tarjeta-modulo .icono {
+    font-size: 36px;
+    margin-bottom: 10px;
+}
+
+.tarjeta-modulo h3 {
+    margin: 10px 0 5px 0;
+    color: #00838f;
+}
+
+.tarjeta-modulo p {
+    font-size: 13px;
+    color: #666666;
+}
+
+/* =========================================
+   Mensajes de alerta (éxito / error)
+   ========================================= */
+.alerta {
+    max-width: 500px;
+    margin: 0 auto 20px auto;
+    padding: 12px 20px;
+    border-radius: 8px;
+    font-size: 14px;
+    text-align: left;
+}
+
+.alerta-exito {
+    background-color: #e8f5e9;
+    color: #2e7d32;
+    border-left: 5px solid #2e7d32;
+}
+
+.alerta-error {
+    background-color: #ffebee;
+    color: #c62828;
+    border-left: 5px solid #c62828;
+}
+
+.alerta ul {
+    margin: 5px 0 0 0;
+    padding-left: 20px;
+}
+
+/* =========================================
+   Tablas de listado (consulta / reporte)
+   ========================================= */
+.tabla-listado {
+    width: 90%;
+    max-width: 1000px;
+    border-collapse: collapse;
+}
+
+.tabla-listado th {
+    background-color: #00acc1;
+    color: white;
+    padding: 12px;
+    font-size: 14px;
+    text-align: left;
+}
+
+.tabla-listado td {
+    font-size: 14px;
+    vertical-align: middle;
+}
+
+.tabla-listado tr:nth-child(even) {
+    background-color: #f9fdfe;
+}
+
+.tabla-listado img.miniatura {
+    width: 50px;
+    height: 50px;
+    object-fit: cover;
+    border-radius: 8px;
+}
+
+.badge {
+    padding: 4px 10px;
+    border-radius: 12px;
+    font-size: 12px;
+    font-weight: bold;
+    color: white;
+    display: inline-block;
+}
+
+.badge-disponible { background-color: #43a047; }
+.badge-tratamiento { background-color: #fb8c00; }
+.badge-adoptada { background-color: #757575; }
+
+.acciones a {
+    display: inline-block;
+    padding: 6px 10px;
+    margin: 2px;
+    border-radius: 5px;
+    font-size: 12px;
+    text-decoration: none;
+    color: white;
+}
+
+.accion-editar { background-color: #1e88e5; }
+.accion-editar:hover { background-color: #1565c0; }
+
+.accion-eliminar { background-color: #e53935; }
+.accion-eliminar:hover { background-color: #c62828; }
+
+/* =========================================
+   Formularios de filtro / búsqueda
+   ========================================= */
+.filtro-form {
+    background-color: #ffffff;
+    border-radius: 10px;
+    box-shadow: 0px 4px 8px rgba(0,0,0,0.15);
+    padding: 20px;
+    margin-bottom: 20px;
+    width: 90%;
+    max-width: 1000px;
+    text-align: left;
+    display: flex;
+    gap: 15px;
+    align-items: flex-end;
+    flex-wrap: wrap;
+}
+
+.filtro-form div {
+    display: flex;
+    flex-direction: column;
+}
+
+.filtro-form label {
+    font-size: 13px;
+    margin-bottom: 5px;
+    color: #00838f;
+    font-weight: bold;
+}
+
+.enlace-simple {
+    display: inline-block;
+    margin-top: 10px;
+    color: #00838f;
+    font-size: 14px;
+    text-decoration: none;
+}
+
+.enlace-simple:hover {
+    text-decoration: underline;
+}
